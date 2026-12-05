@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+frontend/dist/
+storage/
+sample_data/pdfs/
+sample_data/manifest.json
+eval/eval_report.json
+.pytest_cache/

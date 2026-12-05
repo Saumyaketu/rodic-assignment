@@ -1,0 +1,555 @@
+{
+  "total_questions": 28,
+  "top5_hits": 28,
+  "top5_hit_rate_pct": 100.0,
+  "citation_hits": 27,
+  "citation_rate_pct": 96.4,
+  "results": [
+    {
+      "id": "Q01",
+      "category": "general",
+      "expected": "contract-conditions p.1",
+      "in_top5": true,
+      "cited": false,
+      "top5_returned": [
+        "circular-02 p.1",
+        "circular-06 p.1",
+        "contract-conditions p.18",
+        "contract-conditions p.13",
+        "contract-conditions p.1"
+      ],
+      "citations_returned": [
+        "circular-02 p.1",
+        "circular-06 p.1",
+        "contract-conditions p.18"
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "general",
+      "expected": "contract-conditions p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "contract-conditions p.1",
+        "scanned-geotech-bh7 p.1",
+        "technical-spec p.4",
+        "technical-spec p.6",
+        "technical-spec p.7"
+      ],
+      "citations_returned": [
+        "contract-conditions p.1",
+        "scanned-geotech-bh7 p.1",
+        "technical-spec p.4",
+        "contract-conditions p.1"
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "general",
+      "expected": "contract-conditions p.12",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "contract-conditions p.12",
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "circular-03 p.1",
+        "technical-spec p.8"
+      ],
+      "citations_returned": [
+        "contract-conditions p.12",
+        "circular-01 p.1",
+        "circular-01 p.1"
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "general",
+      "expected": "contract-conditions p.13",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "contract-conditions p.13",
+        "contract-conditions p.13",
+        "technical-spec p.4",
+        "technical-spec p.6",
+        "circular-01 p.1"
+      ],
+      "citations_returned": [
+        "contract-conditions p.13",
+        "contract-conditions p.13",
+        "technical-spec p.4"
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "general",
+      "expected": "circular-06 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-06 p.1",
+        "contract-conditions p.13",
+        "contract-conditions p.13",
+        "contract-conditions p.12",
+        "contract-conditions p.12"
+      ],
+      "citations_returned": [
+        "circular-06 p.1",
+        "contract-conditions p.13",
+        "contract-conditions p.13"
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "general",
+      "expected": "contract-conditions p.13",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "contract-conditions p.13",
+        "contract-conditions p.13",
+        "contract-conditions p.18",
+        "technical-spec p.2",
+        "technical-spec p.2"
+      ],
+      "citations_returned": [
+        "contract-conditions p.13",
+        "contract-conditions p.13",
+        "contract-conditions p.18",
+        "contract-conditions p.13"
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "general",
+      "expected": "circular-02 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-02 p.1",
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "technical-spec p.17"
+      ],
+      "citations_returned": [
+        "circular-02 p.1",
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "contract-conditions p.18"
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "general",
+      "expected": "contract-conditions p.18",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "technical-spec p.7",
+        "contract-conditions p.12"
+      ],
+      "citations_returned": [
+        "contract-conditions p.18",
+        "contract-conditions p.18",
+        "contract-conditions p.18"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "general",
+      "expected": "technical-spec p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "technical-spec p.1",
+        "technical-spec p.5",
+        "contract-conditions p.5",
+        "quality-manual p.2",
+        "circular-01 p.1"
+      ],
+      "citations_returned": [
+        "technical-spec p.1",
+        "technical-spec p.5",
+        "contract-conditions p.5"
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "general",
+      "expected": "circular-01 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "technical-spec p.8",
+        "quality-manual p.2",
+        "technical-spec p.8"
+      ],
+      "citations_returned": [
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "technical-spec p.8",
+        "technical-spec p.8"
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "general",
+      "expected": "technical-spec p.8",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "technical-spec p.8",
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "technical-spec p.8",
+        "technical-spec p.8"
+      ],
+      "citations_returned": [
+        "technical-spec p.8",
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "technical-spec p.8",
+        "technical-spec p.8"
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "general",
+      "expected": "circular-03 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-03 p.1",
+        "technical-spec p.14",
+        "quality-manual p.2",
+        "quality-manual p.3",
+        "technical-spec p.14"
+      ],
+      "citations_returned": [
+        "circular-03 p.1",
+        "technical-spec p.14",
+        "quality-manual p.2",
+        "technical-spec p.14"
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "general",
+      "expected": "circular-05 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-05 p.1",
+        "technical-spec p.15",
+        "technical-spec p.15",
+        "technical-spec p.1",
+        "circular-03 p.1"
+      ],
+      "citations_returned": [
+        "circular-05 p.1",
+        "technical-spec p.15",
+        "technical-spec p.15"
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "general",
+      "expected": "circular-04 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-04 p.1",
+        "circular-04 p.1",
+        "technical-spec p.20",
+        "quality-manual p.2",
+        "technical-spec p.20"
+      ],
+      "citations_returned": [
+        "circular-04 p.1",
+        "circular-04 p.1",
+        "technical-spec p.20",
+        "technical-spec p.20"
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "general",
+      "expected": "quality-manual p.2",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "quality-manual p.2",
+        "quality-manual p.3",
+        "quality-manual p.2",
+        "technical-spec p.1",
+        "circular-01 p.1"
+      ],
+      "citations_returned": [
+        "quality-manual p.2",
+        "quality-manual p.3",
+        "quality-manual p.2"
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "general",
+      "expected": "quality-manual p.2",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "quality-manual p.2",
+        "quality-manual p.2",
+        "quality-manual p.1",
+        "technical-spec p.14",
+        "circular-01 p.1"
+      ],
+      "citations_returned": [
+        "quality-manual p.2",
+        "quality-manual p.2",
+        "quality-manual p.1"
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "general",
+      "expected": "quality-manual p.3",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "quality-manual p.3",
+        "quality-manual p.2",
+        "quality-manual p.3",
+        "circular-03 p.1",
+        "technical-spec p.14"
+      ],
+      "citations_returned": [
+        "quality-manual p.3",
+        "quality-manual p.2",
+        "quality-manual p.3"
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "general",
+      "expected": "mom-01-all p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "mom-01-all p.1",
+        "mom-03-all p.1",
+        "mom-pkg1-01 p.1",
+        "mom-02-all p.1",
+        "mom-pkg1-02 p.1"
+      ],
+      "citations_returned": [
+        "mom-01-all p.1",
+        "mom-03-all p.1",
+        "mom-pkg1-01 p.1"
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "general",
+      "expected": "mom-02-all p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "circular-03 p.1",
+        "mom-02-all p.1",
+        "technical-spec p.14",
+        "technical-spec p.15",
+        "technical-spec p.14"
+      ],
+      "citations_returned": [
+        "circular-03 p.1",
+        "mom-02-all p.1",
+        "technical-spec p.14",
+        "technical-spec p.14",
+        "technical-spec p.14"
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "general",
+      "expected": "mom-pkg1-01 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "mom-pkg1-01 p.1",
+        "quality-manual p.2",
+        "scanned-geotech-bh7 p.1",
+        "memo-a-joint p.1",
+        "memo-b-joint p.1"
+      ],
+      "citations_returned": [
+        "mom-pkg1-01 p.1",
+        "quality-manual p.2",
+        "scanned-geotech-bh7 p.1"
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "general",
+      "expected": "mom-pkg1-02 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "mom-pkg1-02 p.1",
+        "scanned-geotech-bh7 p.1",
+        "mom-pkg1-01 p.1",
+        "memo-b-joint p.1",
+        "memo-a-joint p.1"
+      ],
+      "citations_returned": [
+        "mom-pkg1-02 p.1",
+        "scanned-geotech-bh7 p.1",
+        "mom-pkg1-01 p.1"
+      ]
+    },
+    {
+      "id": "Q22",
+      "category": "general",
+      "expected": "mom-pkg2-01 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "quality-manual p.3",
+        "mom-pkg2-01 p.1",
+        "mom-pkg2-02 p.1",
+        "contract-conditions p.1",
+        "scanned-geotech-bh7 p.1"
+      ],
+      "citations_returned": [
+        "quality-manual p.3",
+        "mom-pkg2-01 p.1",
+        "mom-pkg2-02 p.1"
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "general",
+      "expected": "mom-pkg2-02 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "mom-pkg2-02 p.1",
+        "traffic-safety p.1",
+        "mom-pkg2-01 p.1",
+        "mom-pkg1-01 p.1",
+        "scanned-geotech-bh7 p.1"
+      ],
+      "citations_returned": [
+        "mom-pkg2-02 p.1",
+        "traffic-safety p.1",
+        "mom-pkg2-01 p.1"
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "general",
+      "expected": "scanned-geotech-bh7 p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "scanned-geotech-bh7 p.1",
+        "mom-pkg1-01 p.1",
+        "quality-manual p.2",
+        "mom-pkg1-02 p.1",
+        "technical-spec p.18"
+      ],
+      "citations_returned": [
+        "scanned-geotech-bh7 p.1",
+        "mom-pkg1-01 p.1",
+        "quality-manual p.2"
+      ]
+    },
+    {
+      "id": "Q25",
+      "category": "general",
+      "expected": "scanned-ndg-calibration p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "scanned-ndg-calibration p.1",
+        "technical-spec p.1",
+        "quality-manual p.1",
+        "contract-conditions p.3",
+        "technical-spec p.17"
+      ],
+      "citations_returned": [
+        "scanned-ndg-calibration p.1",
+        "technical-spec p.1",
+        "quality-manual p.1"
+      ]
+    },
+    {
+      "id": "Q26",
+      "category": "general",
+      "expected": "emp-guidelines p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "emp-guidelines p.1",
+        "emp-guidelines p.1",
+        "emp-guidelines p.2",
+        "emp-guidelines p.4",
+        "emp-guidelines p.5"
+      ],
+      "citations_returned": [
+        "emp-guidelines p.1",
+        "emp-guidelines p.1",
+        "emp-guidelines p.2",
+        "emp-guidelines p.2",
+        "emp-guidelines p.1"
+      ]
+    },
+    {
+      "id": "Q27",
+      "category": "general",
+      "expected": "traffic-safety p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "traffic-safety p.1",
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "technical-spec p.8",
+        "traffic-safety p.1"
+      ],
+      "citations_returned": [
+        "traffic-safety p.1",
+        "circular-01 p.1",
+        "circular-01 p.1",
+        "traffic-safety p.1"
+      ]
+    },
+    {
+      "id": "Q28",
+      "category": "general",
+      "expected": "drainage-design p.1",
+      "in_top5": true,
+      "cited": true,
+      "top5_returned": [
+        "drainage-design p.1",
+        "drainage-design p.1",
+        "drainage-design p.2",
+        "drainage-design p.4",
+        "drainage-design p.4"
+      ],
+      "citations_returned": [
+        "drainage-design p.1",
+        "drainage-design p.1",
+        "drainage-design p.2",
+        "drainage-design p.2"
+      ]
+    }
+  ]
+}

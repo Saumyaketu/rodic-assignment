@@ -1,0 +1,226 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the Defect Liability Period (DLP) under NH-44 Contract Conditions?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 1
+  },
+  {
+    "id": "Q02",
+    "question": "What percentage of corridor length requires unencumbered Right-of-Way on the Appointed Date?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 1
+  },
+  {
+    "id": "Q03",
+    "question": "What does clause 13.3 say word for word?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 12
+  },
+  {
+    "id": "Q04",
+    "question": "What is the bank guarantee percentage for Performance Security under Clause 15.1?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 13
+  },
+  {
+    "id": "Q05",
+    "question": "What is the current Retention Money cumulative cap and deduction rate under Clause 15.2?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-06",
+    "expected_page": 1
+  },
+  {
+    "id": "Q06",
+    "question": "What was the original Retention Money cap under Clause 15.2 before Circular 06?",
+    "username": "eng_pkg1",
+    "as_on_date": "2025-06-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 13
+  },
+  {
+    "id": "Q07",
+    "question": "How many days does the contractor have to submit a claim notice under Clause 20.1 as of 2026?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-02",
+    "expected_page": 1
+  },
+  {
+    "id": "Q08",
+    "question": "How many days did the contractor have to submit a claim notice under Clause 20.1 on 2025-06-01?",
+    "username": "eng_pkg1",
+    "as_on_date": "2025-06-01",
+    "expected_doc_key": "contract-conditions",
+    "expected_page": 18
+  },
+  {
+    "id": "Q09",
+    "question": "What is the minimum maximum dry density (MDD) for embankment fill under Clause 3.4.1?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "technical-spec",
+    "expected_page": 1
+  },
+  {
+    "id": "Q10",
+    "question": "What is the latest Aggregate Impact Value and compaction MDD limit for WMM under Clause 4.12.3?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-01",
+    "expected_page": 1
+  },
+  {
+    "id": "Q11",
+    "question": "What static weight vibratory roller is specified for rolling WMM in Clause 4.12.4?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "technical-spec",
+    "expected_page": 8
+  },
+  {
+    "id": "Q12",
+    "question": "What is the current minimum bitumen content and binder grade for DBM Grading-II under Clause 5.2.1?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-03",
+    "expected_page": 1
+  },
+  {
+    "id": "Q13",
+    "question": "What is the current minimum laying temperature behind the paver screed for Bituminous Concrete under Clause 6.1.4?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-05",
+    "expected_page": 1
+  },
+  {
+    "id": "Q14",
+    "question": "What is the latest 4-day soaked CBR requirement for the top 500 mm subgrade under Clause 7.8.2?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "circular-04",
+    "expected_page": 1
+  },
+  {
+    "id": "Q15",
+    "question": "In Table 2.1, what is the compaction test frequency and thickness tolerance for GSB?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "quality-manual",
+    "expected_page": 2
+  },
+  {
+    "id": "Q16",
+    "question": "In Table 2.1, what is the Marshall stability requirement and compaction test frequency for DBM?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "quality-manual",
+    "expected_page": 2
+  },
+  {
+    "id": "Q17",
+    "question": "In Table 3.1, what are the minimum cement content, max water-cement ratio, and minimum curing days for M35 concrete?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "quality-manual",
+    "expected_page": 3
+  },
+  {
+    "id": "Q18",
+    "question": "When is the Monthly Progress Review (MPR) held according to the kickoff meeting minutes?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-01-all",
+    "expected_page": 1
+  },
+  {
+    "id": "Q19",
+    "question": "At what ambient rainfall intensity must bituminous paving be suspended during monsoon?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-02-all",
+    "expected_page": 1
+  },
+  {
+    "id": "Q20",
+    "question": "What pile depth is finalized for Pier P-4 of the major bridge at Km 12+400 in PKG-1?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-pkg1-01",
+    "expected_page": 1
+  },
+  {
+    "id": "Q21",
+    "question": "Which basalt quarry is approved for PKG-1 and what is its daily crusher output allocation?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-pkg1-02",
+    "expected_page": 1
+  },
+  {
+    "id": "Q22",
+    "question": "What is the approved RoW compensation amount for the ROB at Km 24+600 in PKG-2?",
+    "username": "eng_pkg2",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-pkg2-01",
+    "expected_page": 1
+  },
+  {
+    "id": "Q23",
+    "question": "How many FASTag lanes and what standard lane width are planned for the Toll Plaza at Km 31+200?",
+    "username": "headoffice",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "mom-pkg2-02",
+    "expected_page": 1
+  },
+  {
+    "id": "Q24",
+    "question": "What minimum rock socketing depth is mandated for piles at Borehole BH-7 (Km 18+200)?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "scanned-geotech-bh7",
+    "expected_page": 1
+  },
+  {
+    "id": "Q25",
+    "question": "How long is the Nuclear Density Gauge NDG-04 calibration valid and how often must it be cross-checked with sand replacement?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "scanned-ndg-calibration",
+    "expected_page": 1
+  },
+  {
+    "id": "Q26",
+    "question": "What is the mandatory compensatory tree plantation ratio under Clause EMP-1.1?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "emp-guidelines",
+    "expected_page": 1
+  },
+  {
+    "id": "Q27",
+    "question": "What is the maximum permissible vehicle speed inside active highway workzones under Clause TS-2.2?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "traffic-safety",
+    "expected_page": 1
+  },
+  {
+    "id": "Q28",
+    "question": "What is the minimum earth cushion cover over RCC box culverts and what pipe class is required under Clause DR-4.1 and DR-4.2?",
+    "username": "eng_pkg1",
+    "as_on_date": "2026-07-01",
+    "expected_doc_key": "drainage-design",
+    "expected_page": 1
+  }
+]

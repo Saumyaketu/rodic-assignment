@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes pulse-highlight {
+  0%, 100% {
+    background-color: rgba(250, 204, 21, 0.38);
+  }
+  50% {
+    background-color: rgba(250, 204, 21, 0.62);
+  }
+}
+
+.highlight-box {
+  animation: pulse-highlight 2.2s ease-in-out infinite;
+}

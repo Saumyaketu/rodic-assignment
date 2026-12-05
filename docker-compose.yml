@@ -1,0 +1,76 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: rodic_rag_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rodic}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rodic_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-rodic_rag}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rodic} -d ${POSTGRES_DB:-rodic_rag}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: rodic_rag_backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-rodic}:${POSTGRES_PASSWORD:-rodic_pass}@db:5432/${POSTGRES_DB:-rodic_rag}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:3b}
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-fastembed}
+      UPLOAD_DIR: /app/storage/uploads
+      SAMPLE_DATA_DIR: /app/sample_data
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./sample_data:/app/sample_data
+      - ./eval:/app/eval
+      - upload_storage:/app/storage
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: rodic_rag_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # Optional: start bundled Ollama container with: docker compose --profile with-ollama up
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["with-ollama"]
+    container_name: rodic_rag_ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  pgdata:
+  upload_storage:
+  ollama_data:
