@@ -9,3 +9,4 @@ sample_data/pdfs/
 sample_data/manifest.json
 eval/eval_report.json
 .pytest_cache/
+/Assignment3_RAG_Presentation*.pptx
